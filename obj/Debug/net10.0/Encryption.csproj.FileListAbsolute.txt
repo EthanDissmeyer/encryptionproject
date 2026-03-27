@@ -1,0 +1,14 @@
+C:\Users\user\Encryption\bin\Debug\net10.0\Encryption.exe
+C:\Users\user\Encryption\bin\Debug\net10.0\Encryption.deps.json
+C:\Users\user\Encryption\bin\Debug\net10.0\Encryption.runtimeconfig.json
+C:\Users\user\Encryption\bin\Debug\net10.0\Encryption.dll
+C:\Users\user\Encryption\bin\Debug\net10.0\Encryption.pdb
+C:\Users\user\Encryption\obj\Debug\net10.0\Encryption.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Encryption\obj\Debug\net10.0\Encryption.AssemblyInfoInputs.cache
+C:\Users\user\Encryption\obj\Debug\net10.0\Encryption.AssemblyInfo.cs
+C:\Users\user\Encryption\obj\Debug\net10.0\Encryption.csproj.CoreCompileInputs.cache
+C:\Users\user\Encryption\obj\Debug\net10.0\Encryption.dll
+C:\Users\user\Encryption\obj\Debug\net10.0\refint\Encryption.dll
+C:\Users\user\Encryption\obj\Debug\net10.0\Encryption.pdb
+C:\Users\user\Encryption\obj\Debug\net10.0\Encryption.genruntimeconfig.cache
+C:\Users\user\Encryption\obj\Debug\net10.0\ref\Encryption.dll
